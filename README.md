@@ -28,6 +28,8 @@
 
 <br />
 
+### **Road to Data Strategy** 🚀!
+
 ### 👨‍💻 Professional Profile
 
 I am a final-year IT Student at **IIS Castelli** (Brescia), currently building a rigorous technical foundation in Computer Science.
